@@ -1,2 +1,7 @@
-# DEM-bleaching-for-surface-runoff-simulation
-Jupyter notebook for simple DEM bleaching using a DEM raster and a stream polygon. It auto-estimates carving parameters, modifies elevations inside the polygon, exports a bleached DEM, and shows before/after results.
+This repository contains a simple notebook-based workflow for DEM bleaching using only two required inputs:
+
+- a DEM raster
+- a stream or bleaching corridor polygon
+
+The main notebook automatically estimates internal carving parameters from DEM resolution and polygon geometry, so the workflow stays lightweight and requires minimal tuning.
+
